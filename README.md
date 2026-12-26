@@ -1,4 +1,4 @@
 # BrainfuckRepository
 <p align="center">
-  <img src="bf.png" width="300" alt="Bf">
+  <img src="bf.png" width="128" alt="Bf">
 </p>
